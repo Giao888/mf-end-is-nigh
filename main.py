@@ -1,3 +1,7 @@
+"""The end is nigh: the funniest doomsday — a make.fun entry.
+
+Writes the doomsday line to entry.txt.
+"""
 import os
 
 TEXT = 'The world will end on a Monday — even the apocalypse has the decency not to ruin a weekend, and frankly it needs the extra day to prepare.'
